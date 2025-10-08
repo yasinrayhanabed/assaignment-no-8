@@ -28,7 +28,7 @@ const Navbar = () => {
           <li>
             <Link 
               to="/" 
-              className={`${isActive('/') ? ' text-gray-900' : 'hover:text-gray-950'} rounded-lg`}
+              className={`${isActive('/') ? 'text-violet-500 underline' : 'text-gray-900 hover:text-gray-950'} rounded-lg`}
             >
               Home
             </Link>
@@ -36,7 +36,7 @@ const Navbar = () => {
           <li>
             <Link 
               to="/apps" 
-              className={`${isActive('/apps') ? ' text-gray-900' : 'hover:text-gray-950'} rounded-lg`}
+              className={`${isActive('/apps') ? 'text-violet-500 underline' : 'text-gray-900 hover:text-gray-950'} rounded-lg`}
             >
               Apps
             </Link>
@@ -44,7 +44,7 @@ const Navbar = () => {
           <li>
             <Link 
               to="/installation" 
-              className={`${isActive('/installation') ? '  text-gray-900' : 'hover:text-gray-950'} rounded-lg`}
+              className={`${isActive('/installation') ? 'text-violet-500 underline' : 'text-gray-900 hover:text-gray-950'} rounded-lg`}
             >
               Installation
             </Link>
@@ -54,16 +54,17 @@ const Navbar = () => {
       
       <div className="navbar-end">
         <a 
-          href="https://github.com/waissbluth" 
+          href="https://github.com/yasinrayhanabed/assaignment-no-8" 
           target="_blank" 
           rel="noopener noreferrer"
-          className="btn btn-primary"
+          className="btn btn-primary flex items-center gap-2"
         >
-          <FaGithub className="mr-2" />
+          <FaGithub className="text-lg" />
           Contribution
         </a>
       </div>
     </div>
+    
   )
 }
 

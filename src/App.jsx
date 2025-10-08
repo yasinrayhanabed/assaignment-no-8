@@ -9,6 +9,7 @@ import Installation from './pages/Installation'
 import ErrorPage from './pages/ErrorPage'
 import Loading from './components/Loading'
 import './App.css'
+import HeroSection from './components/hero'
 
 function App() {
   const [loading, setLoading] = useState(false)
@@ -16,6 +17,7 @@ function App() {
   return (
     <div className="min-h-screen flex flex-col">
       <Navbar />
+      <HeroSection />
       {loading && <Loading />}
       <main className="flex-1">
         <Routes>
@@ -28,14 +30,16 @@ function App() {
           element={<Apps setLoading={setLoading} />} 
           />
           <Route 
-          path="/app/:id" element={<AppDetails setLoading={setLoading} />} 
+          path="/app/:id" 
+          element={<AppDetails setLoading={setLoading} />} 
           />
           <Route 
           path="/installation" 
           element={<Installation setLoading={setLoading} />}
            />
           <Route 
-          path="*" element={<ErrorPage />} 
+          path="*" 
+          element={<ErrorPage />} 
           />
         </Routes>
       </main>

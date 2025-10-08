@@ -38,7 +38,7 @@ const AppDetails = ({ setLoading }) => {
           <h1 className="card-title text-3xl">{app.name}</h1>
           <p className="text-lg text-gray-600">{app.category}</p>
           <div className="rating rating-lg">
-            <span className="text-yellow-500">★</span>
+            <span className="text-yellow-500"><img src="/B12-A08-Hero-Apps/assets/icon-ratings.png" alt="" /></span>
             <span className="ml-2 text-xl">{app.rating}</span>
           </div>
           <p className="py-4">{app.description}</p>
