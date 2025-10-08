@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta Platforms",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (1).webp",
+    "description": "WhatsApp Messenger is a FREE messaging app available for Android and other smartphones. WhatsApp uses your phone's Internet connection (4G/3G/2G/EDGE or Wi-Fi, as available) to message and call friends and family.",
+    "size": 45.2,
+    "reviews": 125000,
+    "ratingAvg": 4.2,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 8000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 35000 },
+      { "name": "5 star", "count": 62000 }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Instagram",
+    "companyName": "Meta Platforms",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (2).webp",
+    "description": "Bringing you closer to the people and things you love. Instagram from Meta connects you with friends and family.",
+    "size": 89.5,
+    "reviews": 98000,
+    "ratingAvg": 4.1,
+    "downloads": 2000000000,
+    "ratings": [
+      { "name": "1 star", "count": 4000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 12000 },
+      { "name": "4 star", "count": 30000 },
+      { "name": "5 star", "count": 45000 }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (3).webp",
+    "description": "TikTok is the leading destination for short-form mobile video. Our mission is to inspire creativity and bring joy.",
+    "size": 156.8,
+    "reviews": 87000,
+    "ratingAvg": 4.4,
+    "downloads": 3000000000,
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 10000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 44000 }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Spotify Music",
+    "companyName": "Spotify AB",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (4).webp",
+    "description": "Spotify is a digital music service that gives you access to millions of songs, podcasts and videos from artists all over the world.",
+    "size": 67.3,
+    "reviews": 76000,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 4000 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 22000 },
+      { "name": "5 star", "count": 40000 }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (5).webp",
+    "description": "Netflix is the world's leading streaming entertainment service with over 200 million paid memberships in over 190 countries.",
+    "size": 78.9,
+    "reviews": 65000,
+    "ratingAvg": 4.0,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 3500 },
+      { "name": "2 star", "count": 6000 },
+      { "name": "3 star", "count": 12000 },
+      { "name": "4 star", "count": 20000 },
+      { "name": "5 star", "count": 23500 }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (6).webp",
+    "description": "Get the official YouTube app on Android phones and tablets. See what the world is watching -- from the hottest music videos to what's popular in gaming.",
+    "size": 134.2,
+    "reviews": 156000,
+    "ratingAvg": 4.1,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 12000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 45000 },
+      { "name": "5 star", "count": 71000 }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Facebook",
+    "companyName": "Meta Platforms",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (1).webp",
+    "description": "Keeping up with friends is faster and easier than ever. Share updates and photos, engage with friends and Pages.",
+    "size": 98.7,
+    "reviews": 89000,
+    "ratingAvg": 3.8,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 12000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 18000 },
+      { "name": "4 star", "count": 22000 },
+      { "name": "5 star", "count": 22000 }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (2).webp",
+    "description": "Telegram is a messaging app with a focus on speed and security, it's super-fast, simple and free.",
+    "size": 52.1,
+    "reviews": 45000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 22000 }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (3).webp",
+    "description": "Discord is your place to talk. Create a home for your communities and friends, where you can stay close and have fun over text, voice, and video.",
+    "size": 87.4,
+    "reviews": 34000,
+    "ratingAvg": 4.2,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 1500 },
+      { "name": "2 star", "count": 2500 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 14000 }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (4).webp",
+    "description": "Zoom is #1 in customer satisfaction and the best unified communication experience on mobile.",
+    "size": 76.8,
+    "reviews": 28000,
+    "ratingAvg": 4.0,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 3000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 8000 },
+      { "name": "5 star", "count": 10000 }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Twitter",
+    "companyName": "X Corp.",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (5).webp",
+    "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+    "size": 65.3,
+    "reviews": 67000,
+    "ratingAvg": 3.9,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 17000 },
+      { "name": "5 star", "count": 17000 }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (6).webp",
+    "description": "Snapchat is a fast and fun way to share the moment with your friends and family.",
+    "size": 89.1,
+    "reviews": 54000,
+    "ratingAvg": 4.1,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 5000 },
+      { "name": "3 star", "count": 8000 },
+      { "name": "4 star", "count": 18000 },
+      { "name": "5 star", "count": 20000 }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Pinterest",
+    "companyName": "Pinterest",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (1).webp",
+    "description": "Pinterest is a visual discovery engine for finding ideas like recipes, home and style inspiration, and more.",
+    "size": 43.7,
+    "reviews": 32000,
+    "ratingAvg": 4.3,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 4000 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 13000 }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "LinkedIn",
+    "companyName": "LinkedIn Corporation",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (2).webp",
+    "description": "LinkedIn is the world's largest professional network on the internet. You can use LinkedIn to find the right job or internship.",
+    "size": 67.9,
+    "reviews": 41000,
+    "ratingAvg": 4.2,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 2000 },
+      { "name": "2 star", "count": 3000 },
+      { "name": "3 star", "count": 6000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 15000 }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Uber",
+    "companyName": "Uber Technologies",
+    "image": "/B12-A08-Hero-Apps/assets/demo-app (3).webp",
+    "description": "Uber is evolving the way the world moves. By seamlessly connecting riders to drivers through our apps.",
+    "size": 78.2,
+    "reviews": 38000,
+    "ratingAvg": 4.0,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 4000 },
+      { "name": "3 star", "count": 7000 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 12000 }
+    ]
+  }
+]
