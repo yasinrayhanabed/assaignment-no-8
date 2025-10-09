@@ -49,7 +49,7 @@ const Apps = ({ setLoading }) => {
       </div>
       {filteredApps.length === 0 ? (
         <div className="text-center py-12">
-          <img src="/B12-A08-Hero-Apps/assets/App-Error.png" alt="app not found" className="mx-auto mb-4" />
+          <img src="/App-Error.png" alt="app not found" className="mx-auto mb-4" />
           <p className="text-xl text-gray-500">Apps not found</p>
         </div>
       ) : (

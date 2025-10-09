@@ -27,7 +27,7 @@ const Installation = ({ setLoading }) => {
         
         {installedApps.length === 0 ? (
           <div className="text-center py-12">
-            <img src="/B12-A08-Hero-Apps/assets/App-Error.png" alt="app not found" className="mx-auto mb-4" />
+            <img src="/App-Error.png" alt="app not found" className="mx-auto mb-4" />
             <p className="text-xl text-gray-500">Apps not found</p>
           </div>
         ) : (
@@ -54,11 +54,11 @@ const Installation = ({ setLoading }) => {
                       <p className="text-sm text-gray-600">{app.companyName}</p>
                       <div className="flex items-center gap-4 text-xs text-gray-500">
                         <span className="flex items-center gap-1 text-green-400">
-                          <img src="/B12-A08-Hero-Apps/assets/icon-downloads.png" alt="" className="w-3 h-3" />
+                          <img src="/icon-downloads.png" alt="" className="w-3 h-3" />
                           {app.downloads?.toLocaleString() || 'N/A'}
                         </span>
                         <span className="flex items-center gap-1 text-amber-400">
-                          <img src="/B12-A08-Hero-Apps/assets/icon-ratings.png" alt="" className="w-3 h-3" />
+                          <img src="/icon-ratings.png" alt="" className="w-3 h-3" />
                           {app.ratingAvg || 'N/A'}
                         </span>
                         <span >{app.size} MB</span>

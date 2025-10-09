@@ -24,7 +24,7 @@ const Navbar = () => {
             </button>
             
             <Link to="/" className="flex items-center">
-              <img src="/B12-A08-Hero-Apps/assets/logo.png" alt="Hero Apps" className="h-10 w-auto" />
+              <img src="/logo.png" alt="Hero Apps" className="h-10 w-auto" />
               <span className="ml-2 text-violet-600 font-bold text-lg">HERO.IO</span>
             </Link>
           </div>

@@ -5,7 +5,7 @@ const ErrorPage = () => {
     <div className="hero min-h-screen bg-gray-100">
       <div className="hero-content text-center">
         <div className="max-w-md">
-          <img src="/B12-A08-Hero-Apps/assets/error-404.png" alt="" />
+          <img src="/error-404.png" alt="" />
 
           <p className="mb-6 text-3xl font-bold text-black">
             Oops, page not found!

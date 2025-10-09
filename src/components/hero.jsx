@@ -20,7 +20,7 @@ export default function HeroSection() {
         <div className="flex justify-center gap-4 mt-6">
           <button className="flex items-center gap-2 border border-gray-600 text-gray-800 px-5 py-3 rounded-lg  transition">
             <img
-              src="/B12-A08-Hero-Apps/assets/gogle.play store.jpeg"
+              src="https://static.vecteezy.com/system/resources/previews/022/484/501/non_2x/google-play-store-icon-logo-symbol-free-png.png"
               alt="Google Play"
               className="h-6"
             />
@@ -28,7 +28,7 @@ export default function HeroSection() {
           </button>
           <button className="flex items-center gap-2 border border-gray-600 text-gray-800 px-5 py-3 rounded-lg transition">
             <img
-              src="/B12-A08-Hero-Apps/assets/appstore.png"
+              src="https://developer.apple.com/news/images/og/app-store-og-twitter.png"
               alt="App Store"
               className="h-6"
             />
@@ -39,7 +39,7 @@ export default function HeroSection() {
 
       
       <div className="flex justify-center relative pt-16">
-        <img src="/B12-A08-Hero-Apps/assets/hero.png" alt="App Preview" className="w-72 md:w-[28rem] relative z-10" />
+        <img src="/hero.png" alt="App Preview" className="w-72 md:w-[28rem] relative z-10" />
       </div>
 
      

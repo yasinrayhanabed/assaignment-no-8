@@ -56,17 +56,17 @@ const AppDetails = ({ setLoading }) => {
               
                 <div className="flex gap-6 mb-4">
                   <div className="text-center">
-                    <img src="/B12-A08-Hero-Apps/assets/icon-downloads.png" alt="Downloads" className="w-6 h-6 mx-auto mb-1" />
+                    <img src="/icon-downloads.png" alt="Downloads" className="w-6 h-6 mx-auto mb-1" />
                     <p className="text-sm text-gray-600">Downloads</p>
                     <p className="font-bold text-black">{formatDownloads(app.downloads)}</p>
                   </div>
                   <div className="text-center">
-                    <img src="/B12-A08-Hero-Apps/assets/icon-ratings.png" alt="Rating" className="w-6 h-6 mx-auto mb-1" />
+                    <img src="/icon-ratings.png" alt="Rating" className="w-6 h-6 mx-auto mb-1" />
                     <p className="text-sm text-gray-600">Average Rating</p>
                     <p className="font-bold text-black">{app.ratingAvg}</p>
                   </div>
                   <div className="text-center">
-                    <img src="/B12-A08-Hero-Apps/assets/icon-review.png" alt="Reviews" className="w-6 h-6 mx-auto mb-1" />
+                    <img src="/icon-review.png" alt="Reviews" className="w-6 h-6 mx-auto mb-1" />
                     <p className="text-sm text-gray-600">Total Reviews</p>
                     <p className="font-bold text-black">{app.reviews.toLocaleString()}</p>
                   </div>
@@ -87,10 +87,10 @@ const AppDetails = ({ setLoading }) => {
               </div>
             </div>
             
-            {/* Border Line */}
+          
             <div className="border-b border-gray-400 mb-6"></div>
             
-            {/* Rating Section */}
+            
             <div className="mb-6">
               <h3 className="text-xl font-bold text-black mb-4">Rating</h3>
               <div className="h-64">
@@ -106,7 +106,7 @@ const AppDetails = ({ setLoading }) => {
               </div>
             </div>
             
-            {/* Description */}
+            
             <div className="mb-6">
               <h3 className="text-xl font-bold text-black mb-4">Description</h3>
               <p className="text-gray-700 leading-relaxed">

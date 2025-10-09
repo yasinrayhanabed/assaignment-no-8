@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="col-span-1 md:col-span-2">
-            <div className='flex'><img src="/B12-A08-Hero-Apps/assets/logo.png" alt="Hero Apps" className="h-10 w-auto mb-4" />
+            <div className='flex'><img src="/logo.png" alt="Hero Apps" className="h-10 w-auto mb-4" />
             <h3 className='font-bold text-xl pt-1'>HERO.IO</h3>
             </div>
             <p className="text-gray-300 mb-4">
