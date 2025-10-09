@@ -62,8 +62,8 @@ const Apps = ({ setLoading }) => {
                 <h2 className="card-title text-lg text-gray-800">{app.title}: <span className="text-sm text-gray-600">Best Mobile App</span></h2>
                 <p className="text-sm text-gray-600 mb-2">{app.companyName}</p>
                 <div className="flex justify-between items-center text-sm text-amber-400 mb-4 ">
-                  <div className='flex items-center bg-green-100 p-2 rounded-lg'> <img src="/B12-A08-Hero-Apps/assets/icon-downloads.png" alt="" className="w-4 h-4 mr-1" /><span className='text-green-400'>{formatDownloads(app.downloads)}</span></div>
-                  <div className='flex items-center bg-amber-100 p-2 rounded-lg'><img src="/B12-A08-Hero-Apps/assets/icon-ratings.png" alt="" className="mr-1 w-4 h-4" /><span>{app.ratingAvg}</span></div>
+                  <div className='flex items-center bg-green-100 p-2 rounded-lg'> <img src="/icon-downloads.png" alt="" className="w-4 h-4 mr-1" /><span className='text-green-400'>{formatDownloads(app.downloads)}</span></div>
+                  <div className='flex items-center bg-amber-100 p-2 rounded-lg'><img src="/icon-ratings.png" alt="" className="mr-1 w-4 h-4" /><span>{app.ratingAvg}</span></div>
                 </div>
 
               </div>

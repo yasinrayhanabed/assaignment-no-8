@@ -50,7 +50,7 @@ const Installation = ({ setLoading }) => {
                   <div className="card-body flex-row items-center">
                     <img src={app.image} alt={app.title} className="rounded-xl w-16 h-16" />
                     <div className="flex-1 ml-4">
-                      <h3 className="card-title text-lg">{app.title}</h3>
+                      <h3 className="card-title text-black text-lg">{app.title}</h3>
                       <p className="text-sm text-gray-600">{app.companyName}</p>
                       <div className="flex items-center gap-4 text-xs text-gray-500">
                         <span className="flex items-center gap-1 text-green-400">
