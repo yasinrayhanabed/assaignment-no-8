@@ -37,7 +37,7 @@ export default function HeroSection() {
 
       {/* Phone Image */}
       <div className="mt-12 flex justify-center">
-        <img src="/B12-A08-Hero-Apps/assets/hero.png" alt="App Preview" className="w-96 md:w-80" />
+        <img src="/B12-A08-Hero-Apps/assets/hero.png" alt="App Preview" className="w-40 md:w-80" />
       </div>
 
       {/* Stats Section */}

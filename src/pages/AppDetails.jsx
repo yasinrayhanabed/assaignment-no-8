@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { useParams, Link } from 'react-router'
+import appsData from '../data/apps.json'
 
 const AppDetails = ({ setLoading }) => {
   const { id } = useParams()
@@ -7,17 +8,9 @@ const AppDetails = ({ setLoading }) => {
 
   useEffect(() => {
     setLoading(true)
-    // Simulate API call
     setTimeout(() => {
-      const appData = {
-        1: { name: 'Task Manager', category: 'Productivity', rating: 4.5, description: 'Organize your tasks efficiently' },
-        2: { name: 'Photo Editor', category: 'Graphics', rating: 4.8, description: 'Edit photos with professional tools' },
-        3: { name: 'Music Player', category: 'Entertainment', rating: 4.2, description: 'Play your favorite music' },
-        4: { name: 'Code Editor', category: 'Development', rating: 4.9, description: 'Write code with syntax highlighting' },
-        5: { name: 'Weather App', category: 'Utility', rating: 4.3, description: 'Check weather forecasts' },
-        6: { name: 'Calculator', category: 'Utility', rating: 4.6, description: 'Perform calculations quickly' }
-      }
-      setApp(appData[id])
+      const foundApp = appsData.find(app => app.id === parseInt(id))
+      setApp(foundApp)
       setLoading(false)
     }, 600)
   }, [id, setLoading])
@@ -33,16 +26,32 @@ const AppDetails = ({ setLoading }) => {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      <div className="card bg-base-100 shadow-xl max-w-2xl mx-auto">
+      <div className="card bg-base-100 shadow-xl max-w-4xl mx-auto">
+        <figure className="px-8 pt-8">
+          <img src={app.image} alt={app.title} className="rounded-xl w-32 h-32" />
+        </figure>
         <div className="card-body">
-          <h1 className="card-title text-3xl">{app.name}</h1>
-          <p className="text-lg text-gray-600">{app.category}</p>
-          <div className="rating rating-lg">
-            <span className="text-yellow-500"><img src="/B12-A08-Hero-Apps/assets/icon-ratings.png" alt="" /></span>
-            <span className="ml-2 text-xl">{app.rating}</span>
+          <h1 className="card-title text-3xl">{app.title}</h1>
+          <p className="text-lg text-gray-600">{app.companyName}</p>
+          <div className="flex items-center gap-4">
+            <div className="rating rating-lg">
+              <span className="text-yellow-500">★</span>
+              <span className="ml-2 text-xl">{app.ratingAvg}</span>
+            </div>
+            <span className="text-gray-500">({app.reviews.toLocaleString()} reviews)</span>
           </div>
           <p className="py-4">{app.description}</p>
-          <div className="card-actions justify-between">
+          <div className="stats shadow">
+            <div className="stat">
+              <div className="stat-title">Downloads</div>
+              <div className="stat-value text-lg">{(app.downloads / 1000000000).toFixed(1)}B+</div>
+            </div>
+            <div className="stat">
+              <div className="stat-title">Size</div>
+              <div className="stat-value text-lg">{app.size} MB</div>
+            </div>
+          </div>
+          <div className="card-actions justify-between mt-4">
             <Link to="/apps" className="btn btn-outline">Back to Apps</Link>
             <button className="btn btn-primary">Install App</button>
           </div>

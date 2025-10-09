@@ -1,6 +1,18 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
+import { useAppContext } from '../context/AppContext'
 
 const Installation = ({ setLoading }) => {
+  const { installedApps, uninstallApp } = useAppContext()
+  const [sortOrder, setSortOrder] = useState('')
+
+  const sortedApps = [...installedApps].sort((a, b) => {
+    if (sortOrder === 'size-high-low') return b.size - a.size
+    if (sortOrder === 'size-low-high') return a.size - b.size
+    if (sortOrder === 'downloads-high-low') return b.downloads - a.downloads
+    if (sortOrder === 'downloads-low-high') return a.downloads - b.downloads
+    return 0
+  })
+
   useEffect(() => {
     setLoading(true)
     const timer = setTimeout(() => setLoading(false), 400)
@@ -8,48 +20,51 @@ const Installation = ({ setLoading }) => {
   }, [setLoading])
 
   return (
-    <div className="container mx-auto px-4 py-8">
-      <h1 className="text-4xl font-bold text-center mb-8">Installation Guide</h1>
+    <div className="bg-white min-h-screen">
+      <div className="container mx-auto px-4 py-8">
+      <h1 className="text-4xl font-bold text-center mb-8 text-black">Your Installed Apps</h1>
+      <p className='text-gray-600 text-center'>Explore All Trending Apps on the Market developed by us</p>
       
-      <div className="max-w-4xl mx-auto">
-        <div className="card bg-base-100 shadow-xl mb-6">
-          <div className="card-body">
-            <h2 className="card-title">System Requirements</h2>
-            <ul className="list-disc list-inside space-y-2">
-              <li>Operating System: Windows 10/11, macOS 10.15+, or Linux</li>
-              <li>RAM: Minimum 4GB, Recommended 8GB</li>
-              <li>Storage: 2GB free space</li>
-              <li>Internet connection for downloads</li>
-            </ul>
+      {installedApps.length > 0 && (
+        <div className="mb-8">
+          <div className="flex justify-between items-center mb-4">
+            <h2 className="text-2xl font-bold"> {installedApps.length} Apps Found</h2>
+            <select 
+              value={sortOrder} 
+              onChange={(e) => setSortOrder(e.target.value)}
+              className="select select-bordered bg-white"
+            >
+              <option value="">Sort by</option>
+              <option value="size-high-low">Size: High-Low</option>
+              <option value="size-low-high">Size: Low-High</option>
+            </select>
           </div>
-        </div>
-
-        <div className="card bg-base-100 shadow-xl mb-6">
-          <div className="card-body">
-            <h2 className="card-title">Installation Steps</h2>
-            <div className="steps steps-vertical">
-              <div className="step step-primary">Download the installer</div>
-              <div className="step step-primary">Run the installer as administrator</div>
-              <div className="step step-primary">Follow the setup wizard</div>
-              <div className="step step-primary">Complete installation</div>
-            </div>
-          </div>
-        </div>
-
-        <div className="card bg-base-100 shadow-xl">
-          <div className="card-body">
-            <h2 className="card-title">Troubleshooting</h2>
-            <div className="collapse collapse-arrow">
-              <input type="checkbox" />
-              <div className="collapse-title text-xl font-medium">
-                Installation fails to start
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {sortedApps.map(app => (
+              <div key={app.id} className="card bg-base-100 shadow-xl">
+                <figure className="px-4 pt-4">
+                  <img src={app.image} alt={app.title} className="rounded-xl w-16 h-16" />
+                </figure>
+                <div className="card-body">
+                  <h3 className="card-title text-lg">{app.title}</h3>
+                  <p className="text-sm text-gray-600">{app.companyName}</p>
+                  <p className="text-xs text-gray-500 mb-2">Size: {app.size} MB</p>
+                  <div className="flex items-center justify-between">
+                    <div className="badge badge-success">Installed</div>
+                    <button 
+                      onClick={() => uninstallApp(app.id)}
+                      className="btn btn-sm btn-error"
+                    >
+                      Uninstall
+                    </button>
+                  </div>
+                </div>
               </div>
-              <div className="collapse-content">
-                <p>Try running the installer as administrator and disable antivirus temporarily.</p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
+      )}
+      
       </div>
     </div>
   )

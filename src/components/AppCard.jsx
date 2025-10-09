@@ -3,35 +3,38 @@ import { FaStar, FaDownload } from 'react-icons/fa'
 
 const AppCard = ({ app }) => {
   const formatDownloads = (downloads) => {
-    if (downloads >= 1000000000) return `${(downloads / 1000000000).toFixed(1)}B`
-    if (downloads >= 1000000) return `${(downloads / 1000000).toFixed(1)}M`
-    if (downloads >= 1000) return `${(downloads / 1000).toFixed(1)}K`
+    if (downloads >= 1000000000) {
+      return `${(downloads / 1000000000).toFixed(1)}B`
+    } else if (downloads >= 1000000) {
+      return `${(downloads / 1000000).toFixed(1)}M`
+    } else if (downloads >= 1000) {
+      return `${(downloads / 1000).toFixed(1)}K`
+    }
     return downloads.toString()
   }
 
   return (
     <Link to={`/app/${app.id}`} className="block">
-      <div className="card bg-white shadow-lg hover:shadow-xl transition-shadow duration-300 cursor-pointer">
-        <figure className="px-6 pt-6">
+      <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow p-4 h-full">
+        <div className="flex flex-col h-full">
           <img 
             src={app.image} 
             alt={app.title}
-            className="rounded-xl w-16 h-16 object-cover"
+            className="w-16 h-16 rounded-lg mx-auto mb-3 object-cover"
           />
-        </figure>
-        <div className="card-body p-6">
-          <h3 className="card-title text-lg font-semibold text-gray-800 line-clamp-2">
+          
+          <h3 className="font-semibold text-gray-900 text-center mb-2 line-clamp-2">
             {app.title}
           </h3>
-          <p className="text-sm text-gray-500 mb-3">{app.companyName}</p>
           
-          <div className="flex items-center justify-between text-sm">
-            <div className="flex items-center text-yellow-500">
-              <FaStar className="mr-1" />
-              <span className="font-medium">{app.ratingAvg}</span>
+          <div className="mt-auto space-y-2">
+            <div className="flex items-center justify-center space-x-1 text-sm text-gray-600">
+              <FaStar className="text-yellow-400" />
+              <span>{app.ratingAvg}</span>
             </div>
-            <div className="flex items-center text-gray-600">
-              <FaDownload className="mr-1" />
+            
+            <div className="flex items-center justify-center space-x-1 text-sm text-gray-600">
+              <FaDownload className="text-green-500" />
               <span>{formatDownloads(app.downloads)}</span>
             </div>
           </div>
