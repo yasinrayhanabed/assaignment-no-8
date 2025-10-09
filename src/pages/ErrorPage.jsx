@@ -7,7 +7,7 @@ const ErrorPage = () => {
         <div className="max-w-md">
           <img src="/B12-A08-Hero-Apps/assets/error-404.png" alt="" />
           <p className="mb-6">
-            Sorry, the page you are looking for doesn't exist or has been moved.
+            Sorry, the page you are looking this is not found.
           </p>
           <Link to="/" className="btn btn-primary">
             Go Home

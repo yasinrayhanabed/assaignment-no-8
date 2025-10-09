@@ -12,6 +12,7 @@ export const useAppContext = () => {
 
 export const AppProvider = ({ children }) => {
   const [installedApps, setInstalledApps] = useState([])
+  const [isLoaded, setIsLoaded] = useState(false)
   const [toast, setToast] = useState(null)
 
   // Load installed apps from localStorage on mount
@@ -20,12 +21,15 @@ export const AppProvider = ({ children }) => {
     if (saved) {
       setInstalledApps(JSON.parse(saved))
     }
+    setIsLoaded(true)
   }, [])
 
-  // Save to localStorage whenever installedApps changes
+  // Save to localStorage whenever installedApps changes (but not on initial load)
   useEffect(() => {
-    localStorage.setItem('installedApps', JSON.stringify(installedApps))
-  }, [installedApps])
+    if (isLoaded) {
+      localStorage.setItem('installedApps', JSON.stringify(installedApps))
+    }
+  }, [installedApps, isLoaded])
 
   const showToast = (message, type = 'success') => {
     setToast({ message, type })

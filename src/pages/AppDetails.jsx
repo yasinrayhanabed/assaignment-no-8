@@ -1,10 +1,13 @@
 import { useState, useEffect } from 'react'
 import { useParams, Link } from 'react-router'
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts'
 import appsData from '../data/apps.json'
+import { useAppContext } from '../context/AppContext'
 
 const AppDetails = ({ setLoading }) => {
   const { id } = useParams()
   const [app, setApp] = useState(null)
+  const { installApp, isAppInstalled } = useAppContext()
 
   useEffect(() => {
     setLoading(true)
@@ -25,8 +28,9 @@ const AppDetails = ({ setLoading }) => {
   }
 
   return (
-    <div className="container mx-auto px-4 py-8">
-      <div className="card bg-base-100 shadow-xl max-w-4xl mx-auto">
+    <div className="bg-gray-100 min-h-screen">
+      <div className="container mx-auto px-4 py-8">
+      <div className="card bg-white shadow-xl max-w-4xl mx-auto">
         <figure className="px-8 pt-8">
           <img src={app.image} alt={app.title} className="rounded-xl w-32 h-32" />
         </figure>
@@ -51,11 +55,38 @@ const AppDetails = ({ setLoading }) => {
               <div className="stat-value text-lg">{app.size} MB</div>
             </div>
           </div>
+          
+          <div className="mt-6">
+            <h3 className="text-xl font-bold mb-4">User Reviews</h3>
+            <div className="h-64">
+              <ResponsiveContainer width="100%" height="100%">
+                <BarChart data={app.ratings}>
+                  <CartesianGrid strokeDasharray="3 3" />
+                  <XAxis dataKey="name" />
+                  <YAxis />
+                  <Tooltip />
+                  <Bar dataKey="count" fill="#8884d8" />
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+          </div>
+
           <div className="card-actions justify-between mt-4">
             <Link to="/apps" className="btn btn-outline">Back to Apps</Link>
-            <button className="btn btn-primary">Install App</button>
+            <button 
+              onClick={() => installApp(app)}
+              disabled={isAppInstalled(app.id)}
+              className={`btn ${
+                isAppInstalled(app.id) 
+                  ? 'btn-disabled' 
+                  : 'btn-primary'
+              }`}
+            >
+              {isAppInstalled(app.id) ? 'Installed' : 'Install App'}
+            </button>
           </div>
         </div>
+      </div>
       </div>
     </div>
   )
