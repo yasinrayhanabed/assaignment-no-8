@@ -45,7 +45,7 @@ const AppDetails = ({ setLoading }) => {
             <span className="text-gray-500">({app.reviews.toLocaleString()} reviews)</span>
           </div>
           <p className="py-4">{app.description}</p>
-          <div className="stats shadow">
+          <div className="stats shadow bg-white">
             <div className="stat">
               <div className="stat-title">Downloads</div>
               <div className="stat-value text-lg">{(app.downloads / 1000000000).toFixed(1)}B+</div>
