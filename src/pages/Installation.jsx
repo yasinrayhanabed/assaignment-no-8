@@ -25,7 +25,12 @@ const Installation = ({ setLoading }) => {
       <h1 className="text-4xl font-bold text-center mb-8 text-black">Your Installed Apps</h1>
       <p className='text-gray-600 text-center'>Explore All Trending Apps on the Market developed by us</p>
       
-      {installedApps.length > 0 && (
+      {installedApps.length === 0 ? (
+        <div className="text-center py-12">
+          <img src="/B12-A08-Hero-Apps/assets/App-Error.png" alt="app not found" className="mx-auto mb-4" />
+          <p className="text-xl text-gray-500">Apps not found</p>
+        </div>
+      ) : (
         <div className="mb-8">
           <div className="flex justify-between items-center mb-4">
             <h2 className="text-2xl font-bold"> {installedApps.length} Apps Found</h2>
