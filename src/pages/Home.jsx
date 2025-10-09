@@ -8,6 +8,13 @@ const Home = ({ setLoading }) => {
   const [trendingApps, setTrendingApps] = useState([])
   const { installApp, isAppInstalled } = useAppContext()
 
+  const formatDownloads = (downloads) => {
+    if (!downloads) return 'N/A'
+    if (downloads >= 1000000000) return (downloads / 1000000000).toFixed(1) + 'B'
+    if (downloads >= 1000000) return (downloads / 1000000).toFixed(1) + 'M'
+    return downloads.toLocaleString()
+  }
+
   useEffect(() => {
     setLoading(true)
     const timer = setTimeout(() => {
@@ -32,37 +39,24 @@ const Home = ({ setLoading }) => {
             {/* Trending Apps Cards Section */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
               {trendingApps.map(app => (
-                <div key={app.id} className="card bg-white shadow-xl">
-                  <figure className="px-4 pt-4">
-                    <img src={app.image} alt={app.title} className="rounded-xl w-16 h-16" />
-                  </figure>
-                  <div className="card-body">
-                    <h2 className="card-title text-lg">{app.title}</h2>
-                    <p className="text-sm text-gray-600">{app.companyName}</p>
-                    <div className="flex items-center gap-2">
-                      <div className="rating rating-sm">
-                        <span className="text-yellow-500">★</span>
-                        <span className="ml-1">{app.ratingAvg}</span>
+                <div key={app.id} className="bg-white p-4 rounded-lg shadow-xl">
+                  <Link to={`/app/${app.id}`} className="card bg-white cursor-pointer">
+                    <img src={app.image} alt={app.title} className="w-full h-48 object-cover rounded-lg" />
+                    <div className="card-body">
+                      <h2 className="card-title text-lg text-gray-800">{app.title}: <span className="text-sm text-gray-600">Best Mobile App</span></h2>
+                      <p className="text-sm text-gray-600 mb-2">{app.companyName}</p>
+                      <div className="flex justify-between items-center text-sm text-amber-400 mb-4">
+                        <div className='flex items-center bg-green-100 p-2 rounded-lg'>
+                          <img src="/B12-A08-Hero-Apps/assets/icon-downloads.png" alt="" className="w-4 h-4 mr-1" />
+                          <span className='text-green-400'>{formatDownloads(app.downloads)}</span>
+                        </div>
+                        <div className='flex items-center bg-amber-100 p-2 rounded-lg'>
+                          <img src="/B12-A08-Hero-Apps/assets/icon-ratings.png" alt="" className="mr-1 w-4 h-4" />
+                          <span>{app.ratingAvg}</span>
+                        </div>
                       </div>
-                      <span className="text-xs text-gray-500">({app.reviews.toLocaleString()})</span>
                     </div>
-                    <div className="card-actions justify-between">
-                      <Link to={`/app/${app.id}`} className="btn btn-outline btn-sm">
-                        View Details
-                      </Link>
-                      <button 
-                        onClick={() => installApp(app)}
-                        disabled={isAppInstalled(app.id)}
-                        className={`btn btn-sm ${
-                          isAppInstalled(app.id) 
-                            ? 'btn-disabled' 
-                            : 'btn-primary'
-                        }`}
-                      >
-                        {isAppInstalled(app.id) ? 'Installed' : 'Install'}
-                      </button>
-                    </div>
-                  </div>
+                  </Link>
                 </div>
               ))}
             </div>

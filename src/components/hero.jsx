@@ -18,29 +18,31 @@ export default function HeroSection() {
 
         
         <div className="flex justify-center gap-4 mt-6">
-          <button className="flex items-center gap-2 bg-black text-white px-5 py-3 rounded-lg hover:bg-gray-800 transition">
+          <button className="flex items-center gap-2 border border-gray-600 text-gray-800 px-5 py-3 rounded-lg  transition">
             <img
-              src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+              src="/B12-A08-Hero-Apps/assets/gogle.play store.jpeg"
               alt="Google Play"
               className="h-6"
             />
+            <p>Google Play</p>
           </button>
-          <button className="flex items-center gap-2 bg-black text-white px-5 py-3 rounded-lg hover:bg-gray-800 transition">
+          <button className="flex items-center gap-2 border border-gray-600 text-gray-800 px-5 py-3 rounded-lg transition">
             <img
-              src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+              src="/B12-A08-Hero-Apps/assets/appstore.png"
               alt="App Store"
               className="h-6"
             />
+            <p>App Store</p>
           </button>
         </div>
       </div>
 
-      {/* Phone Image */}
-      <div className="mt-12 flex justify-center">
-        <img src="/B12-A08-Hero-Apps/assets/hero.png" alt="App Preview" className="w-40 md:w-80" />
+      
+      <div className="flex justify-center relative pt-16">
+        <img src="/B12-A08-Hero-Apps/assets/hero.png" alt="App Preview" className="w-72 md:w-[28rem] relative z-10" />
       </div>
 
-      {/* Stats Section */}
+     
       <div className="bg-gradient-to-r from-purple-600 to-indigo-500 text-white py-10 mt-16">
         <div className="text-3xl font-bold mb-4">Trusted by Millions, Built for You</div>
         <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-6">

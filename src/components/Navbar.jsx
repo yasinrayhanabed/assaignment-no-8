@@ -52,7 +52,7 @@ const Navbar = () => {
           </div>
           
           <a 
-            href="https://github.com/yourusername" 
+            href="https://github.com/yasinrayhanabed/assaignment-no-8" 
             target="_blank" 
             rel="noopener noreferrer"
             className="flex items-center space-x-2 bg-gradient-to-br from-violet-700 to-violet-400 text-white px-4 py-2 rounded-lg hover:from-violet-800 hover:to-violet-500 transition-all duration-300"

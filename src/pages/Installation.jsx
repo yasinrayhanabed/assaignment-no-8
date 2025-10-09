@@ -66,7 +66,7 @@ const Installation = ({ setLoading }) => {
                     </div>
                     <button 
                       onClick={() => uninstallApp(app.id)}
-                      className="btn btn-sm btn-error"
+                      className="btn border-none bg-green-400 text-white hover:bg-green-500"
                     >
                       Uninstall
                     </button>
