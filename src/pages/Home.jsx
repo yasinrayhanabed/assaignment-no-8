@@ -2,11 +2,9 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
 import HeroSection from '../components/hero'
 import appsData from '../data/apps.json'
-import { useAppContext } from '../context/AppContext'
 
 const Home = ({ setLoading }) => {
   const [trendingApps, setTrendingApps] = useState([])
-  const { installApp, isAppInstalled } = useAppContext()
 
   const formatDownloads = (downloads) => {
     if (!downloads) return 'N/A'

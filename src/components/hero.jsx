@@ -43,7 +43,7 @@ export default function HeroSection() {
       </div>
 
      
-      <div className="bg-gradient-to-r from-purple-600 to-indigo-500 text-white py-10 mt-16">
+      <div className="bg-gradient-to-r from-purple-600 to-indigo-500 text-white py-10 mt-0 pb-20">
         <div className="text-3xl font-bold mb-4">Trusted by Millions, Built for You</div>
         <div className="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-6">
             

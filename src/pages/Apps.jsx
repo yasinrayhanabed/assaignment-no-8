@@ -1,12 +1,10 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router'
 import appsData from '../data/apps.json'
-import { useAppContext } from '../context/AppContext'
 
 const Apps = ({ setLoading }) => {
   const [apps, setApps] = useState([])
   const [searchQuery, setSearchQuery] = useState('')
-  const { installApp, isAppInstalled } = useAppContext()
 
   const formatDownloads = (downloads) => {
     if (!downloads) return 'N/A'
