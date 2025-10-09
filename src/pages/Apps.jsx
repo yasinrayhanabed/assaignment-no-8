@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link } from 'react-router'
+import { FaSearch } from 'react-icons/fa'
 import appsData from '../data/apps.json'
 
 const Apps = ({ setLoading }) => {
@@ -35,13 +36,16 @@ const Apps = ({ setLoading }) => {
       
       <div className="flex justify-between items-center mb-8">
         <p className="text-lg font-semibold text-gray-700">({filteredApps.length}) Apps Found</p>
-        <input 
-          type="text" 
-          placeholder="Search apps..." 
-          value={searchQuery}
-          onChange={(e) => setSearchQuery(e.target.value)}
-          className="input input-bordered bg-white border-gray-600 placeholder-gray-600"
-        />
+        <div className="relative">
+          <FaSearch className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-700 z-10 pointer-events-none" size={16} />
+          <input 
+            type="text" 
+            placeholder="Search apps..." 
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            className="input input-bordered bg-white border-gray-600 placeholder-gray-600 text-gray-800 pl-10 relative z-0"
+          />
+        </div>
       </div>
       {filteredApps.length === 0 ? (
         <div className="text-center py-12">
